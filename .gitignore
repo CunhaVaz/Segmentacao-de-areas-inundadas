@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data (too large for GitHub — provide download instructions in README)
+data/Image/
+data/Mask/
+archive.zip
+
+# Model checkpoints (binários grandes — excedem o limite de 100MB do GitHub)
+results/checkpoints/*.pt
+results/checkpoints/*.pth
+app/best.pt
+app/*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Hidden Claude folders
+.claude/
